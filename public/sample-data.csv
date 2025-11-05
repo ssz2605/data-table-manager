@@ -1,0 +1,4 @@
+id,name,email,age,role,department
+1,Deepa,deepa@example.com,26,Engineer,R&D
+2,Rahul,rahul@example.com,30,Designer,Design
+3,Sameer,sameer@example.com,24,Intern,Support
